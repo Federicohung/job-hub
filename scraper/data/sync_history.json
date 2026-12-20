@@ -2,28 +2,6 @@
   {
     "status": "complete",
     "progress": 100,
-    "syncId": "20261105-010036",
-    "lastSync": "2026-11-05T01:00:36.733090+00:00",
-    "batchSize": 500,
-    "maxAgeDays": 30,
-    "processed": 319,
-    "added": 74,
-    "updated": 68,
-    "deduped": 177,
-    "removed": 89,
-    "keptExisting": 4810,
-    "totalInDb": 5129,
-    "sources": [
-      "arbeitnow",
-      "computrabajo-cl",
-      "infojobs",
-      "remotive"
-    ],
-    "message": "+74 nuevos, ~68 actualizados, =177 duplicados, -89 expirados → 5129 total"
-  },
-  {
-    "status": "complete",
-    "progress": 100,
     "syncId": "20261105-162037",
     "lastSync": "2026-11-05T16:20:37.731807+00:00",
     "batchSize": 500,
@@ -1995,5 +1973,28 @@
       "remotive"
     ],
     "message": "+74 nuevos, ~71 actualizados, =197 duplicados, -93 expirados → 5190 total"
+  },
+  {
+    "status": "complete",
+    "progress": 100,
+    "syncId": "20261220-232211",
+    "lastSync": "2026-12-20T23:22:11.663144+00:00",
+    "batchSize": 500,
+    "maxAgeDays": 30,
+    "processed": 431,
+    "added": 61,
+    "updated": 150,
+    "deduped": 221,
+    "removed": 103,
+    "keptExisting": 4717,
+    "totalInDb": 5147,
+    "sources": [
+      "arbeitnow",
+      "computrabajo-cl",
+      "getonboard",
+      "infojobs",
+      "remotive"
+    ],
+    "message": "+61 nuevos, ~150 actualizados, =221 duplicados, -103 expirados → 5147 total"
   }
 ]
